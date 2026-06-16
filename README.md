@@ -29,9 +29,6 @@ No corporate, personal, confidential or production data is included.
 - Machine learning classification
 - Information security basics
 
-## Project Structure
-
-text egpuaccess-demo/ ├── src/              # source code ├── README.md ├── requirements.txt └── .gitignore 
 
 ## Purpose
 
