@@ -4,7 +4,7 @@ Demo project for analyzing user authorization events and estimating access risk 
 
 ## Project Overview
 
-EGPUAccess Demo is a sanitized portfolio version of a project inspired by my internship experience in the information security department at Bashkirenergo.
+EPGUAccess Demo is a sanitized portfolio version of a project inspired by my internship experience in the information security department at Bashkirenergo.
 
 The project focuses on analyzing user login and authorization events, detecting potentially suspicious access attempts and supporting access decision-making with data-driven methods.
 
