@@ -1,4 +1,4 @@
-# EGPUAccess Demo
+# EPGUAccess Demo
 
 Demo project for analyzing user authorization events and estimating access risk in information security tasks.
 
